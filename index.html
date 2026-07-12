@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Video Downloader — Téléchargez YouTube, TikTok, Instagram gratuitement</title>
+<meta name="description" content="Téléchargez rapidement et gratuitement des vidéos YouTube, TikTok et Instagram en MP4 ou MP3. Rapide, simple, sans inscription.">
+<meta name="keywords" content="télécharger vidéo youtube, télécharger tiktok, télécharger instagram, video downloader gratuit, youtube to mp3">
+<link rel="canonical" href="https://video-downloader.vercel.app/">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Video Downloader — YouTube, TikTok, Instagram">
+<meta property="og:description" content="Téléchargez vos vidéos préférées en quelques secondes, gratuitement.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://video-downloader.vercel.app/">
+
+<!-- Schema.org -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Video Downloader",
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": "Web",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
+}
+</script>
+
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#7c3aed">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-glow"></div>
+
+  <header class="hero">
+    <div class="badge">⚡ Rapide • Gratuit • Sans inscription</div>
+    <h1>Téléchargez vos vidéos<br><span class="gradient-text">en un clic</span></h1>
+    <p class="subtitle">YouTube · TikTok · Instagram — MP4 ou MP3, qualité originale</p>
+  </header>
+
+  <main class="card">
+    <div class="input-group">
+      <input type="text" id="video-url" placeholder="Collez le lien de la vidéo ici..." autocomplete="off">
+    </div>
+
+    <div class="format-toggle">
+      <button class="format-btn active" data-format="mp4" onclick="selectFormat('mp4', this)">🎬 Vidéo (MP4)</button>
+      <button class="format-btn" data-format="mp3" onclick="selectFormat('mp3', this)">🎵 Audio (MP3)</button>
+    </div>
+
+    <button class="btn-main" id="download-btn" onclick="downloadVideo()">
+      <span id="btn-text">Télécharger</span>
+    </button>
+
+    <div id="loading" class="loading" style="display:none;">
+      <div class="spinner"></div>
+      <p>Traitement en cours...</p>
+    </div>
+
+    <div id="error" class="error-box" style="display:none;"></div>
+  </main>
+
+  <section class="features">
+    <div class="feature"><span>⚡</span><p>Ultra rapide</p></div>
+    <div class="feature"><span>🔒</span><p>Sans inscription</p></div>
+    <div class="feature"><span>🎯</span><p>Qualité originale</p></div>
+  </section>
+
+  <footer>
+    <p>© 2026 Video Downloader — Usage personnel uniquement. Respectez les droits d'auteur.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
